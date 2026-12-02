@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="course_list">
+    <item>BSIT</item>
+    <item>BSCS</item>
+    <item>BSMA</item>
+    <item>BSCE</item>
+    </string-array>
+</resources>
