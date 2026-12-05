@@ -74,23 +74,23 @@
                 android:textSize="13sp" />
 
 
-            <!-- COFFEE ITEM 2 -->
+            <!--  ITEM 1 -->
 
             <LinearLayout
-                android:id="@+id/linearLayout3"
+                android:id="@+id/linearLayout1"
                 android:layout_width="match_parent"
                 android:layout_height="125dp"
                 android:layout_marginTop="12dp"
-                android:background="@drawable/coffeecard"
+                android:background="@drawable/menubg"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:padding="10dp">
 
                 <ImageView
-                    android:id="@+id/imgCappuccino"
+                    android:id="@+id/imgJacket"
                     android:layout_width="105dp"
                     android:layout_height="105dp"
-                    android:contentDescription="Cappuccino image"
+                    android:contentDescription="Jacket image"
                     android:scaleType="centerCrop"
                     android:src="@drawable/nujacket" />
 
@@ -114,12 +114,12 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
-                        android:text="₱100.00"
+                        android:text="₱750.00"
                         android:textColor="#555555"
                         android:textSize="15sp" />
 
                     <Button
-                        android:id="@+id/btnCappuccino"
+                        android:id="@+id/btnJacket"
                         android:layout_width="match_parent"
                         android:layout_height="42dp"
                         android:layout_marginTop="5dp"
@@ -130,23 +130,23 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- COFFEE ITEM 3 -->
+            <!-- ITEM 2 -->
 
             <LinearLayout
-                android:id="@+id/linearLayout4"
+                android:id="@+id/linearLayout2"
                 android:layout_width="match_parent"
                 android:layout_height="125dp"
                 android:layout_marginTop="12dp"
-                android:background="@drawable/coffeecard"
+                android:background="@drawable/menubg"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:padding="10dp">
 
                 <ImageView
-                    android:id="@+id/imgLatte"
+                    android:id="@+id/imgTumbler"
                     android:layout_width="105dp"
                     android:layout_height="105dp"
-                    android:contentDescription="Cafe Latte image"
+                    android:contentDescription="Tumbler image"
                     android:scaleType="centerCrop"
                     android:src="@drawable/nutumbler" />
 
@@ -170,12 +170,12 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
-                        android:text="₱110.00"
+                        android:text="₱500.00"
                         android:textColor="#555555"
                         android:textSize="15sp" />
 
                     <Button
-                        android:id="@+id/btnLatte"
+                        android:id="@+id/btnTumbler"
                         android:layout_width="match_parent"
                         android:layout_height="42dp"
                         android:layout_marginTop="5dp"
@@ -186,23 +186,23 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- COFFEE ITEM 4 -->
+            <!--  ITEM 3 -->
 
             <LinearLayout
-                android:id="@+id/linearLayout5"
+                android:id="@+id/linearLayout3"
                 android:layout_width="match_parent"
                 android:layout_height="125dp"
                 android:layout_marginTop="12dp"
-                android:background="@drawable/coffeecard"
+                android:background="@drawable/menubg"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:padding="10dp">
 
                 <ImageView
-                    android:id="@+id/imgMocha"
+                    android:id="@+id/imgToteBag"
                     android:layout_width="105dp"
                     android:layout_height="105dp"
-                    android:contentDescription="Cafe Mocha image"
+                    android:contentDescription="Tote Bag image"
                     android:scaleType="centerCrop"
                     android:src="@drawable/nutotebag" />
 
@@ -226,12 +226,12 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
-                        android:text="₱120.00"
+                        android:text="₱399.00"
                         android:textColor="#555555"
                         android:textSize="15sp" />
 
                     <Button
-                        android:id="@+id/btnMocha"
+                        android:id="@+id/btnToteBag"
                         android:layout_width="match_parent"
                         android:layout_height="42dp"
                         android:layout_marginTop="5dp"
@@ -242,23 +242,23 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- COFFEE ITEM 5 -->
+            <!-- ITEM 4 -->
 
             <LinearLayout
-                android:id="@+id/linearLayout6"
+                android:id="@+id/linearLayout4"
                 android:layout_width="match_parent"
                 android:layout_height="125dp"
                 android:layout_marginTop="12dp"
-                android:background="@drawable/coffee_card"
+                android:background="@drawable/menubg"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:padding="10dp">
 
                 <ImageView
-                    android:id="@+id/imgAmericano"
+                    android:id="@+id/imgShirt"
                     android:layout_width="105dp"
                     android:layout_height="105dp"
-                    android:contentDescription="Americano image"
+                    android:contentDescription="Shirt image"
                     android:scaleType="centerCrop"
                     android:src="@drawable/nushirt" />
 
@@ -282,12 +282,12 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
-                        android:text="₱90.00"
+                        android:text="₱450.00"
                         android:textColor="#555555"
                         android:textSize="15sp" />
 
                     <Button
-                        android:id="@+id/btnAmericano"
+                        android:id="@+id/btnShirt"
                         android:layout_width="match_parent"
                         android:layout_height="42dp"
                         android:layout_marginTop="5dp"

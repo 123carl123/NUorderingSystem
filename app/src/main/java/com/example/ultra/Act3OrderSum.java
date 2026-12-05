@@ -10,13 +10,11 @@ import androidx.appcompat.app.AppCompatActivity;
 
     public class Act3OrderSum extends AppCompatActivity {
 
-        TextView txtEspresso, txtCappuccino, txtLatte;
-        TextView txtMocha, txtAmericano, txtTotal;
+        TextView txtJacket, txtTumbler, txtToteBag, txtShirt, txtTotal;
 
         Button btnConfirmOrder, btnBackMenu;
 
-        int espressoQty, cappuccinoQty, latteQty;
-        int mochaQty, americanoQty;
+        int JacketQty, TumblerQty, ToteBagQty, ShirtQty;
 
         int total = 0;
 
@@ -27,11 +25,10 @@ import androidx.appcompat.app.AppCompatActivity;
 
             // CONNECT XML IDS
 
-            txtEspresso = findViewById(R.id.txtEspresso);
-            txtCappuccino = findViewById(R.id.txtCappuccino);
-            txtLatte = findViewById(R.id.txtLatte);
-            txtMocha = findViewById(R.id.txtMocha);
-            txtAmericano = findViewById(R.id.txtAmericano);
+            txtJacket = findViewById(R.id.txtJacket);
+            txtTumbler = findViewById(R.id.txtTumbler);
+            txtToteBag = findViewById(R.id.txtToteBag);
+            txtShirt = findViewById(R.id.txtShirt);
             txtTotal = findViewById(R.id.txtTotal);
 
             btnConfirmOrder = findViewById(R.id.btnConfirmOrder);
@@ -41,11 +38,10 @@ import androidx.appcompat.app.AppCompatActivity;
 
             Intent intent = getIntent();
 
-            espressoQty = intent.getIntExtra("espressoQty", 0);
-            cappuccinoQty = intent.getIntExtra("cappuccinoQty", 0);
-            latteQty = intent.getIntExtra("latteQty", 0);
-            mochaQty = intent.getIntExtra("mochaQty", 0);
-            americanoQty = intent.getIntExtra("americanoQty", 0);
+            JacketQty = intent.getIntExtra("JacketQty", 0);
+            TumblerQty = intent.getIntExtra("TumblerQty", 0);
+            ToteBagQty = intent.getIntExtra("ToteBagQty", 0);
+            ShirtQty = intent.getIntExtra("ShirtQty", 0);
 
             // DISPLAY ORDER SUMMARY
 
@@ -94,44 +90,36 @@ import androidx.appcompat.app.AppCompatActivity;
 
             total = 0;
 
-            if (espressoQty > 0) {
-                txtEspresso.setText("Espresso x " + espressoQty +
-                        " = ₱" + (espressoQty * 80));
-                total += espressoQty * 80;
+            if (JacketQty > 0) {
+                txtJacket.setText("NU Jacket x " + JacketQty +
+                        " = ₱" + (JacketQty * 750));
+                total += JacketQty * 750;
             } else {
-                txtEspresso.setVisibility(TextView.GONE);
+                txtJacket.setVisibility(TextView.GONE);
             }
 
-            if (cappuccinoQty > 0) {
-                txtCappuccino.setText("Cappuccino x " + cappuccinoQty +
-                        " = ₱" + (cappuccinoQty * 100));
-                total += cappuccinoQty * 100;
+            if (TumblerQty > 0) {
+                txtTumbler.setText("NU Tumbler x " + TumblerQty +
+                        " = ₱" + (TumblerQty * 500));
+                total += TumblerQty * 500;
             } else {
-                txtCappuccino.setVisibility(TextView.GONE);
+                txtTumbler.setVisibility(TextView.GONE);
             }
 
-            if (latteQty > 0) {
-                txtLatte.setText("Cafe Latte x " + latteQty +
-                        " = ₱" + (latteQty * 110));
-                total += latteQty * 110;
+            if (ToteBagQty > 0) {
+                txtToteBag.setText("NU Tote Bag x " + ToteBagQty +
+                        " = ₱" + (ToteBagQty * 399));
+                total += ToteBagQty * 399;
             } else {
-                txtLatte.setVisibility(TextView.GONE);
+                txtToteBag.setVisibility(TextView.GONE);
             }
 
-            if (mochaQty > 0) {
-                txtMocha.setText("Cafe Mocha x " + mochaQty +
-                        " = ₱" + (mochaQty * 120));
-                total += mochaQty * 120;
+            if (ShirtQty > 0) {
+                txtShirt.setText("NU T-Shirt x " + ShirtQty +
+                        " = ₱" + (ShirtQty * 450));
+                total += ShirtQty * 450;
             } else {
-                txtMocha.setVisibility(TextView.GONE);
-            }
-
-            if (americanoQty > 0) {
-                txtAmericano.setText("Americano x " + americanoQty +
-                        " = ₱" + (americanoQty * 90));
-                total += americanoQty * 90;
-            } else {
-                txtAmericano.setVisibility(TextView.GONE);
+                txtShirt.setVisibility(TextView.GONE);
             }
 
             txtTotal.setText("Total: ₱" + total);

@@ -1,5 +1,6 @@
 package com.example.ultra;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -26,14 +27,14 @@ public class Act3Order extends AppCompatActivity {
             String username = etUsername.getText().toString().trim();
             String password = etPassword.getText().toString().trim();
 
-            if (username.isEmpty() || password.isEmpty()) {
-                Toast.makeText(this,
-                        "Please enter your username and password.",
-                        Toast.LENGTH_SHORT).show();
+            if (username.equals("student") && password.equals("12345")) {
+                Intent intent = new Intent(
+                        Act3Order.this, Act3Dash.class);
+                intent.putExtra("username", username);
+                startActivity(intent);
+                Toast.makeText(Act3Order.this, "Login Successful!", Toast.LENGTH_SHORT).show();
             } else {
-                Toast.makeText(this,
-                        "Welcome, " + username + "!",
-                        Toast.LENGTH_SHORT).show();
+                Toast.makeText(Act3Order.this, "Invalid username or password.", Toast.LENGTH_SHORT).show();
             }
         });
     }

@@ -25,7 +25,7 @@
                 android:id="@+id/textView"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="NU COFFEE"
+                android:text="NU Supplies"
                 android:textColor="#08275D"
                 android:textSize="27sp"
                 android:textStyle="bold" />
@@ -56,49 +56,42 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="15dp"
-                android:background="@drawable/coffeecard"
+                android:background="@drawable/menubg"
                 android:orientation="vertical"
                 android:padding="18dp">
 
                 <TextView
-                    android:id="@+id/txtEspresso"
+                    android:id="@+id/txtJacket"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="8dp"
-                    android:text="Espresso"
+                    android:text="Jacket"
                     android:textSize="15sp" />
 
                 <TextView
-                    android:id="@+id/txtCappuccino"
+                    android:id="@+id/txtTumbler"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="8dp"
-                    android:text="Cappuccino"
+                    android:text="Tumbler"
                     android:textSize="15sp" />
 
                 <TextView
-                    android:id="@+id/txtLatte"
+                    android:id="@+id/txtToteBag"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="8dp"
-                    android:text="Cafe Latte"
+                    android:text="Tote Bag"
                     android:textSize="15sp" />
 
                 <TextView
-                    android:id="@+id/txtMocha"
+                    android:id="@+id/txtShirt"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="8dp"
-                    android:text="Cafe Mocha"
+                    android:text="Shirt"
                     android:textSize="15sp" />
 
-                <TextView
-                    android:id="@+id/txtAmericano"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:padding="8dp"
-                    android:text="Americano"
-                    android:textSize="15sp" />
 
                 <View
                     android:layout_width="match_parent"
@@ -135,6 +128,7 @@
                 android:id="@+id/btnBackMenu"
                 android:layout_width="match_parent"
                 android:layout_height="55dp"
+                android:backgroundTint="#08275D"
                 android:layout_marginTop="10dp"
                 android:text="BACK TO MENU" />
 

@@ -18,13 +18,12 @@ import androidx.appcompat.app.AppCompatActivity;
 public class Act3Dash extends AppCompatActivity {
 
     EditText edtSearch;
-    Button btnEspresso, btnCappuccino, btnLatte, btnMocha, btnAmericano, btnViewCart;
-    LinearLayout linearLayout2, linearLayout3, linearLayout4, linearLayout5, linearLayout6;
-    int espressoQty = 0;
-    int cappuccinoQty = 0;
-    int latteQty = 0;
-    int mochaQty = 0;
-    int americanoQty = 0;
+    Button btnJacket, btnTumbler, btnToteBag, btnShirt, btnViewCart;
+    LinearLayout linearLayout1, linearLayout2, linearLayout3, linearLayout4, linearLayout5;
+    int JacketQty = 0;
+    int TumblerQty = 0;
+    int ToteBagQty = 0;
+    int ShirtQty = 0;
 
     int total = 0;
 
@@ -35,42 +34,38 @@ public class Act3Dash extends AppCompatActivity {
 
         edtSearch = findViewById(R.id.edtSearch);
 
-        btnCappuccino = findViewById(R.id.btnCappuccino);
-        btnLatte = findViewById(R.id.btnLatte);
-        btnMocha = findViewById(R.id.btnMocha);
-        btnAmericano = findViewById(R.id.btnAmericano);
+        btnJacket = findViewById(R.id.btnJacket);
+        btnTumbler = findViewById(R.id.btnTumbler);
+        btnToteBag = findViewById(R.id.btnToteBag);
+        btnShirt = findViewById(R.id.btnShirt);
         btnViewCart = findViewById(R.id.btnViewCart);
 
+        linearLayout1 = findViewById(R.id.linearLayout1);
         linearLayout2 = findViewById(R.id.linearLayout2);
         linearLayout3 = findViewById(R.id.linearLayout3);
         linearLayout4 = findViewById(R.id.linearLayout4);
-        linearLayout5 = findViewById(R.id.linearLayout5);
-        linearLayout6 = findViewById(R.id.linearLayout6);
 
-        btnEspresso.setOnClickListener(v -> {
-            espressoQty++;
-            Toast.makeText(this, "Espresso added to cart!", Toast.LENGTH_SHORT).show();
+        btnJacket.setOnClickListener(v -> {
+            JacketQty++;
+            Toast.makeText(this, "NU Jacket added to cart!", Toast.LENGTH_SHORT).show();
         });
 
-        btnCappuccino.setOnClickListener(v -> {
-            cappuccinoQty++;
-            Toast.makeText(this, "Cappuccino added to cart!", Toast.LENGTH_SHORT).show();
+        btnTumbler.setOnClickListener(v -> {
+            TumblerQty++;
+            Toast.makeText(this, "NU Tumbler added to cart!", Toast.LENGTH_SHORT).show();
         });
 
-        btnLatte.setOnClickListener(v -> {
-            latteQty++;
-            Toast.makeText(this, "Cafe Latte added to cart!", Toast.LENGTH_SHORT).show();
+        btnToteBag.setOnClickListener(v -> {
+            ToteBagQty++;
+            Toast.makeText(this, "NU Tote Bag added to cart!", Toast.LENGTH_SHORT).show();
         });
 
-        btnMocha.setOnClickListener(v -> {
-            mochaQty++;
-            Toast.makeText(this, "Cafe Mocha added to cart!", Toast.LENGTH_SHORT).show();
+        btnShirt.setOnClickListener(v -> {
+            ShirtQty++;
+            Toast.makeText(this, "NU T-Shirt added to cart!", Toast.LENGTH_SHORT).show();
         });
 
-        btnAmericano.setOnClickListener(v -> {
-            americanoQty++;
-            Toast.makeText(this, "Americano added to cart!", Toast.LENGTH_SHORT).show();
-        });
+
 
         edtSearch.addTextChangedListener(new TextWatcher() {
 
@@ -83,20 +78,19 @@ public class Act3Dash extends AppCompatActivity {
 
                 String search = s.toString().toLowerCase().trim();
 
+                linearLayout1.setVisibility(
+                        "Jacket".contains(search) ? View.VISIBLE : View.GONE);
+
                 linearLayout2.setVisibility(
-                        "espresso".contains(search) ? View.VISIBLE : View.GONE);
+                        "Tumbler".contains(search) ? View.VISIBLE : View.GONE);
 
                 linearLayout3.setVisibility(
-                        "cappuccino".contains(search) ? View.VISIBLE : View.GONE);
+                        "Tote Bag".contains(search) ? View.VISIBLE : View.GONE);
 
                 linearLayout4.setVisibility(
-                        "cafe latte".contains(search) ? View.VISIBLE : View.GONE);
+                        "Shirt".contains(search) ? View.VISIBLE : View.GONE);
 
-                linearLayout5.setVisibility(
-                        "cafe mocha".contains(search) ? View.VISIBLE : View.GONE);
 
-                linearLayout6.setVisibility(
-                        "americano".contains(search) ? View.VISIBLE : View.GONE);
             }
 
             @Override
@@ -110,22 +104,14 @@ public class Act3Dash extends AppCompatActivity {
                     Act3Dash.this,
                     Act3OrderSum.class
             );
-            intent.putExtra("espressoQty", espressoQty);
-            intent.putExtra("cappuccinoQty", cappuccinoQty);
-            intent.putExtra("latteQty", latteQty);
-            intent.putExtra("mochaQty", mochaQty);
-            intent.putExtra("americanoQty", americanoQty);
+            intent.putExtra("JacketQty", JacketQty);
+            intent.putExtra("TumblerQty", TumblerQty);
+            intent.putExtra("ToteBagQty", ToteBagQty);
+            intent.putExtra("ShirtQty", ShirtQty);
             startActivity(intent);
 
         });
 
-        btnEspresso.setOnClickListener(v -> {
-            espressoQty++;
-
-            Toast.makeText(this,
-                    "Espresso added to cart!",
-                    Toast.LENGTH_SHORT).show();
-        });
 
     }
 
@@ -135,34 +121,28 @@ public class Act3Dash extends AppCompatActivity {
 
         StringBuilder cartDetails = new StringBuilder();
 
-        if (espressoQty > 0) {
-            cartDetails.append("Espresso x ").append(espressoQty)
-                    .append(" = ₱").append(80 * espressoQty).append("\n\n");
-            total += 80 * espressoQty;
+        if (JacketQty > 0) {
+            cartDetails.append("Jacket x ").append(JacketQty)
+                    .append(" = ₱").append(750 * JacketQty).append("\n\n");
+            total += 750 * JacketQty;
         }
 
-        if (cappuccinoQty > 0) {
-            cartDetails.append("Cappuccino x ").append(cappuccinoQty)
-                    .append(" = ₱").append(100 * cappuccinoQty).append("\n\n");
-            total += 100 * cappuccinoQty;
+        if (TumblerQty > 0) {
+            cartDetails.append("Tumbler x ").append(TumblerQty)
+                    .append(" = ₱").append(500 * TumblerQty).append("\n\n");
+            total += 500 * TumblerQty;
         }
 
-        if (latteQty > 0) {
-            cartDetails.append("Cafe Latte x ").append(latteQty)
-                    .append(" = ₱").append(110 * latteQty).append("\n\n");
-            total += 110 * latteQty;
+        if (ToteBagQty > 0) {
+            cartDetails.append("Tote Bag x ").append(ToteBagQty)
+                    .append(" = ₱").append(399 * ToteBagQty).append("\n\n");
+            total += 399 * ToteBagQty;
         }
 
-        if (mochaQty > 0) {
-            cartDetails.append("Cafe Mocha x ").append(mochaQty)
-                    .append(" = ₱").append(120 * mochaQty).append("\n\n");
-            total += 120 * mochaQty;
-        }
-
-        if (americanoQty > 0) {
-            cartDetails.append("Americano x ").append(americanoQty)
-                    .append(" = ₱").append(90 * americanoQty).append("\n\n");
-            total += 90 * americanoQty;
+        if (ShirtQty > 0) {
+            cartDetails.append("T-Shirt x ").append(ShirtQty)
+                    .append(" = ₱").append(450 * ShirtQty).append("\n\n");
+            total += 450 * ShirtQty;
         }
 
         if (total == 0) {
@@ -183,11 +163,10 @@ public class Act3Dash extends AppCompatActivity {
                     .setPositiveButton("OK", null)
                     .setNegativeButton("Clear Cart", (dialog, which) -> {
 
-                        espressoQty = 0;
-                        cappuccinoQty = 0;
-                        latteQty = 0;
-                        mochaQty = 0;
-                        americanoQty = 0;
+                        JacketQty = 0;
+                        TumblerQty = 0;
+                        ToteBagQty = 0;
+                        ShirtQty = 0;
 
                         Toast.makeText(this, "Cart cleared!", Toast.LENGTH_SHORT).show();
 
